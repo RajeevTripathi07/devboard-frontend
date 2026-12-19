@@ -3,6 +3,7 @@ import { AppShell } from './components/layout/AppShell';
 import { DashboardPage } from './pages/DashboardPage';
 import { ProjectPage } from './pages/ProjectPage';
 import { AIPage } from './pages/AIPage';
+// this is a comment
 
 export default function App() {
   return (
